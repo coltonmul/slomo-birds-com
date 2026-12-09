@@ -1,0 +1,18 @@
+{
+ "domain": "slowmotionbirds.com",
+ "pages": [
+  "/",
+  "/workflow/",
+  "/contact-sheets/",
+  "/contact-sheets/2026-08-10-north-wing-double-feeder/",
+  "/contact-sheets/2024-12-31-overcast-tree-feeder/",
+  "/contact-sheets/2024-12-30-afternoon-window-double-feeder-batch-2/",
+  "/contact-sheets/2024-12-30-afternoon-window-double-feeder/",
+  "/footage-levels/",
+  "/light-and-lens/",
+  "/waveform/",
+  "/player/",
+  "/privacy/"
+ ],
+ "why": "The footer list from footernav.py (slomo-birds-com). /licensing/plimsoll/ is a noindex client proof page in footernav's `unlisted`: its own footer lists every page and marks itself; the public pages do not link it."
+}
