@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Licensing selects for Plimsoll Studios | Slow Motion Birds</title>
+<meta name="description" content="28 slow motion selects of Catskills species, graded and camera original, prepared for Plimsoll Studios.">
+<meta property="og:title" content="Slow Motion Birds: licensing selects for Plimsoll Studios">
+<meta property="og:description" content="28 slow motion selects of Catskills species, 4K at 120 fps, graded and camera original.">
+<meta property="og:image" content="https://slowmotionbirds.com/licensing/plimsoll/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A barred owl in falling snow looking down into the lens.">
+<meta property="og:url" content="https://slowmotionbirds.com/licensing/plimsoll/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://slowmotionbirds.com/licensing/plimsoll/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* Palette from the homepage, measured there 2026-09-20: linen on pitch 16.27, dust-text 7.89, sun 8.83.
+   Pairs new to this page were measured with contrast.py on 2026-12-09 (see the build notes). */
+:root { --pitch:#0C0E10; --linen:#F0EBE0; --dust-text:#ACA595; --sun:#E8A13A; --line:#23262B; --card:#14171A; }
+html { background: var(--pitch); }
+body { font-family:'DM Sans',sans-serif; font-weight:300; color:var(--linen); background:var(--pitch); line-height:1.6; }
+a { color: var(--sun); }
+:focus-visible { outline:2px solid var(--sun); outline-offset:3px; }
+.wrap { max-width:1300px; margin:0 auto; padding:0 24px; }
+.topstamp { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.08em; color:var(--dust-text); padding:14px 0 0; }
+header.intro { padding:42px 0 26px; border-bottom:1px solid var(--line); }
+.annot { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--dust-text); margin-bottom:14px; }
+h1 { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:clamp(48px,8vw,104px); line-height:.86; text-transform:uppercase; letter-spacing:-1px; }
+h1 .sun { color:var(--sun); }
+.lede { max-width:720px; margin-top:18px; font-size:18px; text-wrap:pretty; }
+.facts { display:flex; flex-wrap:wrap; gap:10px 26px; margin-top:18px; font-family:'DM Mono',monospace; font-size:13px; color:var(--dust-text); }
+.facts b { color:var(--linen); font-weight:500; }
+.bar { position:sticky; top:0; z-index:5; background:rgba(12,14,16,.94); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+.bar .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px; padding-top:12px; padding-bottom:12px; }
+.seg { display:inline-flex; border:1px solid #6A6F76; border-radius:2px; overflow:hidden; }
+.seg button { font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; min-height:44px; padding:0 16px; background:transparent; color:var(--linen); border:0; cursor:pointer; }
+.seg button[aria-pressed="true"] { background:var(--sun); color:var(--pitch); font-weight:500; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; }
+.chip { font-family:'DM Sans',sans-serif; font-size:14px; min-height:44px; padding:0 14px; border-radius:22px; border:1px solid #6A6F76; background:transparent; color:var(--linen); cursor:pointer; transition:background .2s, color .2s; }
+.chip.on { background:var(--linen); color:var(--pitch); border-color:var(--linen); font-weight:500; }
+.count { font-family:'DM Mono',monospace; font-size:12px; color:var(--dust-text); margin-left:auto; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(380px,1fr)); gap:26px; padding:28px 0 48px; }
+@media (max-width:440px) { .grid { grid-template-columns:1fr; } }
+.clip { background:var(--card); border:1px solid var(--line); border-radius:3px; overflow:hidden; transition:transform .35s cubic-bezier(.2,.9,.3,1.25), border-color .2s; }
+.clip:hover { transform:translateY(-3px); border-color:#3A3F46; }
+.clip[hidden] { display:none; }
+.frame { position:relative; aspect-ratio:16/9; background:#000; }
+.frame video { width:100%; height:100%; display:block; object-fit:cover; background:#000; }
+.play { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:transparent; border:0; cursor:pointer; color:var(--linen); }
+.play span { width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:rgba(12,14,16,.72); transition:opacity .25s, transform .25s; }
+.play svg { width:30px; height:30px; }
+.play .i-pause { display:none; }
+.clip.playing .play .i-play { display:none; }
+.clip.playing .play .i-pause { display:flex; opacity:0; }
+.clip.playing .play:hover .i-pause, .clip.playing .play:focus-visible .i-pause { opacity:1; }
+.tools { position:absolute; top:10px; right:10px; display:flex; gap:8px; z-index:2; }
+.tick, .full { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 12px; border-radius:2px; background:rgba(12,14,16,.72); color:var(--linen); font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; border:1px solid rgba(240,235,224,.45); cursor:pointer; }
+.full { width:44px; justify-content:center; padding:0; }
+.full svg { width:20px; height:20px; }
+.tick input { width:18px; height:18px; accent-color:var(--sun); cursor:pointer; }
+.num { position:absolute; left:10px; top:10px; font-family:'DM Mono',monospace; font-size:12px; padding:4px 8px; background:rgba(12,14,16,.72); border-radius:2px; }
+.caption { padding:14px 16px 18px; }
+.caption h3 { font-family:'Big Shoulders Display',sans-serif; font-weight:700; font-size:26px; letter-spacing:.3px; line-height:1.05; text-transform:uppercase; }
+.what { margin-top:6px; font-size:16px; }
+.meta { margin-top:8px; font-family:'DM Mono',monospace; font-size:12px; color:var(--dust-text); }
+.cat { margin-top:10px; font-size:14px; color:var(--dust-text); }
+.cat span { display:inline-block; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--pitch); background:var(--sun); padding:1px 7px; border-radius:2px; margin-right:6px; }
+section.notes { border-top:1px solid var(--line); padding:40px 0 30px; display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; }
+section.notes h2 { font-family:'Big Shoulders Display',sans-serif; font-weight:900; font-size:30px; text-transform:uppercase; margin-bottom:10px; }
+section.notes p, section.notes li { font-size:16px; margin-bottom:8px; }
+section.notes ul { padding-left:18px; }
+.sectstamp { font-family:'DM Mono',monospace; font-size:12px; color:var(--dust-text); margin-top:10px; }
+.footer { border-top:1px solid var(--line); padding:34px 0 40px; text-align:center; }
+/* FOOTER-NAV:START  every page of the site, on every page of the site (2026-09-26) */
+.fnav,.fmeta { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px 22px; max-width:1060px; margin:0 auto; font-family:'DM Mono',ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; line-height:1.3; }
+.fnav { margin-top:12px; } .fmeta { margin-top:12px; }
+.fnav a,.fmeta a,.fmeta span { display:inline-flex; align-items:center; justify-content:center; min-height:44px; min-width:44px; margin:0; color:#ACA595; text-decoration:none; }
+.fnav a:hover,.fmeta a:hover { color:#E8A13A; }
+.fnav a[aria-current] { color:#E8A13A; }
+/* FOOTER-NAV:END */
+.stamp { margin-top:16px; font-family:'DM Mono',monospace; font-size:12px; color:var(--dust-text); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition:none !important; animation:none !important; } .clip:hover { transform:none; } }
+</style>
+</head>
+<body>
+<div class="wrap"><p class="topstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p></div>
+<header class="intro">
+  <div class="wrap">
+    <p class="annot">Footage licensing &middot; Prepared for Plimsoll Studios</p>
+    <h1>Catskills birds,<br><span class="sun">slowed down.</span></h1>
+    <p class="lede">28 selects from Colton Mulligan&rsquo;s slow motion archive: barred owls in a snowstorm, red-tailed hawks, blue jays in flight and the feeder scrambles in between. Every species shown here also lives in the Catskills. Each clip opens graded; tick <b>Ungraded</b> on a clip, or flip the switch below for all of them, to see the camera original in S-Log3.</p>
+    <div class="facts"><span><b>28</b> clips</span><span><b>18</b> species</span><span><b>Sony A7S III</b> &middot; 4K &middot; 10-bit 4:2:2</span><span><b>120 fps</b>, shown 5x slower</span></div>
+  </div>
+</header>
+<div class="bar">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Grade for every clip">
+      <button type="button" id="all-graded" aria-pressed="true">Graded</button>
+      <button type="button" id="all-log" aria-pressed="false">Ungraded (S-Log3)</button>
+    </div>
+    <div class="chips" role="group" aria-label="Filter clips">
+    <button type="button" class="chip on" data-g="all" aria-pressed="true">All</button>
+    <button type="button" class="chip" data-g="raptors" aria-pressed="false">Owls and hawks</button>
+    <button type="button" class="chip" data-g="feeder" aria-pressed="false">Feeder action</button>
+    <button type="button" class="chip" data-g="winter" aria-pressed="false">Snow and ice</button>
+    <button type="button" class="chip" data-g="woods" aria-pressed="false">Woods and spring</button>
+    <button type="button" class="chip" data-g="mammals" aria-pressed="false">Mammals</button>
+    </div>
+    <span class="count" id="count">28 shown</span>
+  </div>
+</div>
+<main class="wrap">
+<div class="grid" id="grid">
+  <article class="clip" data-groups="raptors winter" id="owl-stare">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/owl-stare-poster.jpg"
+        data-graded="media/owl-stare-graded.mp4" data-log="media/owl-stare-log.mp4"
+        aria-label="Barred owl looks down into the lens as snow falls, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Barred Owl"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">01</span>
+    </div>
+    <div class="caption">
+      <h3>Barred Owl</h3>
+      <p class="what">Barred owl looks down into the lens as snow falls</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard oak, snowstorm, January</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="raptors winter" id="owl-lamppost">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/owl-lamppost-poster.jpg"
+        data-graded="media/owl-lamppost-graded.mp4" data-log="media/owl-lamppost-log.mp4"
+        aria-label="Barred owl on a snow-capped lamppost, turning to camera, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Barred Owl"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">02</span>
+    </div>
+    <div class="caption">
+      <h3>Barred Owl</h3>
+      <p class="what">Barred owl on a snow-capped lamppost, turning to camera</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Front yard lamppost, snowstorm</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="raptors winter" id="owl-branch">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/owl-branch-poster.jpg"
+        data-graded="media/owl-branch-graded.mp4" data-log="media/owl-branch-log.mp4"
+        aria-label="Barred owl face-on in snow-laden branches, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Barred Owl"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">03</span>
+    </div>
+    <div class="caption">
+      <h3>Barred Owl</h3>
+      <p class="what">Barred owl face-on in snow-laden branches</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard woods, snowstorm</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="raptors" id="hawk-oak">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/hawk-oak-poster.jpg"
+        data-graded="media/hawk-oak-graded.mp4" data-log="media/hawk-oak-log.mp4"
+        aria-label="Red-tailed hawk in the oak overhead, scanning the yard, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Red-tailed Hawk"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">04</span>
+    </div>
+    <div class="caption">
+      <h3>Red-tailed Hawk</h3>
+      <p class="what">Red-tailed hawk in the oak overhead, scanning the yard</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard oak, early spring</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="raptors winter" id="hawk-ice">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/hawk-ice-poster.jpg"
+        data-graded="media/hawk-ice-graded.mp4" data-log="media/hawk-ice-log.mp4"
+        aria-label="Red-tailed hawk perched in an ice-glazed tree, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Red-tailed Hawk"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">05</span>
+    </div>
+    <div class="caption">
+      <h3>Red-tailed Hawk</h3>
+      <p class="what">Red-tailed hawk perched in an ice-glazed tree</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard, ice storm, January</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="raptors" id="hawk-playground">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/hawk-playground-poster.jpg"
+        data-graded="media/hawk-playground-graded.mp4" data-log="media/hawk-playground-log.mp4"
+        aria-label="Red-tailed hawk on the backyard playground treehouse, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Red-tailed Hawk"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">06</span>
+    </div>
+    <div class="caption">
+      <h3>Red-tailed Hawk</h3>
+      <p class="what">Red-tailed hawk on the backyard playground treehouse</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard playground, early spring</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="raptors" id="hawk-soar">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/hawk-soar-poster.jpg"
+        data-graded="media/hawk-soar-graded.mp4" data-log="media/hawk-soar-log.mp4"
+        aria-label="Red-tailed hawk banking overhead, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Red-tailed Hawk"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">07</span>
+    </div>
+    <div class="caption">
+      <h3>Red-tailed Hawk</h3>
+      <p class="what">Red-tailed hawk banking overhead</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Over the backyard, early spring</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder" id="jay-land">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/jay-land-poster.jpg"
+        data-graded="media/jay-land-graded.mp4" data-log="media/jay-land-log.mp4"
+        aria-label="Blue jay lands wings-out on the platform feeder, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Blue Jay"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">08</span>
+    </div>
+    <div class="caption">
+      <h3>Blue Jay</h3>
+      <p class="what">Blue jay lands wings-out on the platform feeder</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard platform feeder, late spring</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="winter" id="jay-takeoff">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/jay-takeoff-poster.jpg"
+        data-graded="media/jay-takeoff-graded.mp4" data-log="media/jay-takeoff-log.mp4"
+        aria-label="Blue jay on an icy branch against a winter sky, then takes off, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Blue Jay"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">09</span>
+    </div>
+    <div class="caption">
+      <h3>Blue Jay</h3>
+      <p class="what">Blue jay on an icy branch against a winter sky, then takes off</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard, after the ice storm</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder winter" id="jay-platform">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/jay-platform-poster.jpg"
+        data-graded="media/jay-platform-graded.mp4" data-log="media/jay-platform-log.mp4"
+        aria-label="Blue jay works the platform feeder as a second bird swoops in, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Blue Jay"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">10</span>
+    </div>
+    <div class="caption">
+      <h3>Blue Jay</h3>
+      <p class="what">Blue jay works the platform feeder as a second bird swoops in</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard platform feeder, snowstorm</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder winter" id="starling-squabble">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/starling-squabble-poster.jpg"
+        data-graded="media/starling-squabble-graded.mp4" data-log="media/starling-squabble-log.mp4"
+        aria-label="Starlings squabble as one flies in to the platform, slow motion"></video>
+      <button class="play" type="button" aria-label="Play European Starling"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">11</span>
+    </div>
+    <div class="caption">
+      <h3>European Starling</h3>
+      <p class="what">Starlings squabble as one flies in to the platform</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard platform feeder, snowstorm</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder" id="starling-spring">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/starling-spring-poster.jpg"
+        data-graded="media/starling-spring-graded.mp4" data-log="media/starling-spring-log.mp4"
+        aria-label="Starling in breeding gloss over a soft green yard, slow motion"></video>
+      <button class="play" type="button" aria-label="Play European Starling"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">12</span>
+    </div>
+    <div class="caption">
+      <h3>European Starling</h3>
+      <p class="what">Starling in breeding gloss over a soft green yard</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard platform feeder, late spring</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder winter" id="chickadee-flyin">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/chickadee-flyin-poster.jpg"
+        data-graded="media/chickadee-flyin-graded.mp4" data-log="media/chickadee-flyin-log.mp4"
+        aria-label="Chickadee flies in to the platform beside a house finch, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Carolina Chickadee"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">13</span>
+    </div>
+    <div class="caption">
+      <h3>Carolina Chickadee</h3>
+      <p class="what">Chickadee flies in to the platform beside a house finch</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard platform feeder, snowstorm</p>
+      <p class="cat"><span>Catskills</span> Black-capped is the Catskills chickadee; Carolina is its near twin</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder winter" id="finch-scramble">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/finch-scramble-poster.jpg"
+        data-graded="media/finch-scramble-graded.mp4" data-log="media/finch-scramble-log.mp4"
+        aria-label="Feeder battle: house finches and a cardinal jostle for seed, slow motion"></video>
+      <button class="play" type="button" aria-label="Play House Finch and Northern Cardinal"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">14</span>
+    </div>
+    <div class="caption">
+      <h3>House Finch and Northern Cardinal</h3>
+      <p class="what">Feeder battle: house finches and a cardinal jostle for seed</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard platform feeder, snowstorm</p>
+      <p class="cat"><span>Catskills</span> Both year-round residents</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder winter" id="cardinal-arrivals">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/cardinal-arrivals-poster.jpg"
+        data-graded="media/cardinal-arrivals-graded.mp4" data-log="media/cardinal-arrivals-log.mp4"
+        aria-label="Cardinal pair at an iced feeder as a chickadee darts in, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Northern Cardinal"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">15</span>
+    </div>
+    <div class="caption">
+      <h3>Northern Cardinal</h3>
+      <p class="what">Cardinal pair at an iced feeder as a chickadee darts in</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard feeder hung with icicles</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder winter" id="cardinal-snowfall">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/cardinal-snowfall-poster.jpg"
+        data-graded="media/cardinal-snowfall-graded.mp4" data-log="media/cardinal-snowfall-log.mp4"
+        aria-label="Male cardinal holds the feeder while a smaller bird flies in, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Northern Cardinal"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">16</span>
+    </div>
+    <div class="caption">
+      <h3>Northern Cardinal</h3>
+      <p class="what">Male cardinal holds the feeder while a smaller bird flies in</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard feeder, falling snow</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="winter" id="cardinal-lamppost">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/cardinal-lamppost-poster.jpg"
+        data-graded="media/cardinal-lamppost-graded.mp4" data-log="media/cardinal-lamppost-log.mp4"
+        aria-label="Male cardinal at the iced feeder beside the yard lamppost, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Northern Cardinal"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">17</span>
+    </div>
+    <div class="caption">
+      <h3>Northern Cardinal</h3>
+      <p class="what">Male cardinal at the iced feeder beside the yard lamppost</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard, ice storm</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="winter" id="bluebird-ice">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/bluebird-ice-poster.jpg"
+        data-graded="media/bluebird-ice-graded.mp4" data-log="media/bluebird-ice-log.mp4"
+        aria-label="A pair of bluebirds at an ice-glazed feeder, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Eastern Bluebird"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">18</span>
+    </div>
+    <div class="caption">
+      <h3>Eastern Bluebird</h3>
+      <p class="what">A pair of bluebirds at an ice-glazed feeder</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard, after the ice storm</p>
+      <p class="cat"><span>Catskills</span> Breeds here; some winter over</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="winter" id="junco-snow">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/junco-snow-poster.jpg"
+        data-graded="media/junco-snow-graded.mp4" data-log="media/junco-snow-log.mp4"
+        aria-label="Juncos and a cardinal forage on the snow, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Dark-eyed Junco"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">19</span>
+    </div>
+    <div class="caption">
+      <h3>Dark-eyed Junco</h3>
+      <p class="what">Juncos and a cardinal forage on the snow</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard ground, ice storm</p>
+      <p class="cat"><span>Catskills</span> Year-round; breeds on the high peaks</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder" id="downy">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/downy-poster.jpg"
+        data-graded="media/downy-graded.mp4" data-log="media/downy-log.mp4"
+        aria-label="Downy woodpecker climbs onto the feeder, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Downy Woodpecker"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">20</span>
+    </div>
+    <div class="caption">
+      <h3>Downy Woodpecker</h3>
+      <p class="what">Downy woodpecker climbs onto the feeder</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard feeder, winter sun</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder" id="red-bellied">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/red-bellied-poster.jpg"
+        data-graded="media/red-bellied-graded.mp4" data-log="media/red-bellied-log.mp4"
+        aria-label="Red-bellied woodpecker swings around the feeder, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Red-bellied Woodpecker"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">21</span>
+    </div>
+    <div class="caption">
+      <h3>Red-bellied Woodpecker</h3>
+      <p class="what">Red-bellied woodpecker swings around the feeder</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard feeder, winter sun</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder" id="nuthatch">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/nuthatch-poster.jpg"
+        data-graded="media/nuthatch-graded.mp4" data-log="media/nuthatch-log.mp4"
+        aria-label="Nuthatch head-down on the feeder as a chickadee drops in, slow motion"></video>
+      <button class="play" type="button" aria-label="Play White-breasted Nuthatch"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">22</span>
+    </div>
+    <div class="caption">
+      <h3>White-breasted Nuthatch</h3>
+      <p class="what">Nuthatch head-down on the feeder as a chickadee drops in</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard feeder, winter morning</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="woods" id="sapsucker">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/sapsucker-poster.jpg"
+        data-graded="media/sapsucker-graded.mp4" data-log="media/sapsucker-log.mp4"
+        aria-label="Yellow-bellied sapsucker working a tree trunk, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Yellow-bellied Sapsucker"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">23</span>
+    </div>
+    <div class="caption">
+      <h3>Yellow-bellied Sapsucker</h3>
+      <p class="what">Yellow-bellied sapsucker working a tree trunk</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard tree, winter</p>
+      <p class="cat"><span>Catskills</span> Breeds in the Catskills</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder" id="hummingbird">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/hummingbird-poster.jpg"
+        data-graded="media/hummingbird-graded.mp4" data-log="media/hummingbird-log.mp4"
+        aria-label="Ruby-throated hummingbird rests on the feeder arm, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Ruby-throated Hummingbird"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">24</span>
+    </div>
+    <div class="caption">
+      <h3>Ruby-throated Hummingbird</h3>
+      <p class="what">Ruby-throated hummingbird rests on the feeder arm</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard feeder, late summer</p>
+      <p class="cat"><span>Catskills</span> Summer breeder</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="woods" id="grosbeak">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/grosbeak-poster.jpg"
+        data-graded="media/grosbeak-graded.mp4" data-log="media/grosbeak-log.mp4"
+        aria-label="Male rose-breasted grosbeak among new spring leaves, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Rose-breasted Grosbeak"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">25</span>
+    </div>
+    <div class="caption">
+      <h3>Rose-breasted Grosbeak</h3>
+      <p class="what">Male rose-breasted grosbeak among new spring leaves</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard tree line, May</p>
+      <p class="cat"><span>Catskills</span> Summer breeder</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="feeder mammals" id="squirrel">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/squirrel-poster.jpg"
+        data-graded="media/squirrel-graded.mp4" data-log="media/squirrel-log.mp4"
+        aria-label="Gray squirrel stretches from the trunk to raid the feeder, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Eastern Gray Squirrel"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">26</span>
+    </div>
+    <div class="caption">
+      <h3>Eastern Gray Squirrel</h3>
+      <p class="what">Gray squirrel stretches from the trunk to raid the feeder</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard feeder, winter</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="woods" id="turkey">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/turkey-poster.jpg"
+        data-graded="media/turkey-graded.mp4" data-log="media/turkey-log.mp4"
+        aria-label="Wild turkey hen strides through the yard, slow motion"></video>
+      <button class="play" type="button" aria-label="Play Wild Turkey"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">27</span>
+    </div>
+    <div class="caption">
+      <h3>Wild Turkey</h3>
+      <p class="what">Wild turkey hen strides through the yard</p>
+      <p class="meta">4K &middot; 120 fps &middot; 5x slower &middot; Backyard edge, May</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+  <article class="clip" data-groups="mammals" id="deer">
+    <div class="frame">
+      <video preload="none" playsinline muted loop poster="media/deer-poster.jpg"
+        data-graded="media/deer-graded.mp4" data-log="media/deer-log.mp4"
+        aria-label="Young white-tailed buck in velvet, alert at the wood line, slow motion"></video>
+      <button class="play" type="button" aria-label="Play White-tailed Deer"><span class="i-play"><svg class="icon icon-play" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M231.36 116.19L87.28 28.06a14 14 0 0 0-14.18-.27A13.69 13.69 0 0 0 66 39.87v176.26a13.69 13.69 0 0 0 7.1 12.08a14 14 0 0 0 14.18-.27l144.08-88.13a13.82 13.82 0 0 0 0-23.62m-6.26 13.38L81 217.7a2 2 0 0 1-2.06 0a1.78 1.78 0 0 1-1-1.61V39.87a1.78 1.78 0 0 1 1-1.61A2.06 2.06 0 0 1 80 38a2 2 0 0 1 1 .31l144.1 88.12a1.82 1.82 0 0 1 0 3.14"/></svg></span><span class="i-pause"><svg class="icon icon-pause" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M200 34h-40a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2h-40a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2ZM96 34H56a14 14 0 0 0-14 14v160a14 14 0 0 0 14 14h40a14 14 0 0 0 14-14V48a14 14 0 0 0-14-14m2 174a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V48a2 2 0 0 1 2-2h40a2 2 0 0 1 2 2Z"/></svg></span></button>
+      <div class="tools">
+        <label class="tick"><input type="checkbox" class="ungraded"> Ungraded</label>
+        <button class="full" type="button" aria-label="Full screen"><svg class="icon icon-corners-out" width="24" height="24" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M214 48v40a6 6 0 0 1-12 0V54h-34a6 6 0 0 1 0-12h40a6 6 0 0 1 6 6M88 202H54v-34a6 6 0 0 0-12 0v40a6 6 0 0 0 6 6h40a6 6 0 0 0 0-12m120-40a6 6 0 0 0-6 6v34h-34a6 6 0 0 0 0 12h40a6 6 0 0 0 6-6v-40a6 6 0 0 0-6-6M88 42H48a6 6 0 0 0-6 6v40a6 6 0 0 0 12 0V54h34a6 6 0 0 0 0-12"/></svg></button>
+      </div>
+      <span class="num">28</span>
+    </div>
+    <div class="caption">
+      <h3>White-tailed Deer</h3>
+      <p class="what">Young white-tailed buck in velvet, alert at the wood line</p>
+      <p class="meta">4K &middot; 60 fps &middot; 2.5x slower &middot; Backyard wood line, June</p>
+      <p class="cat"><span>Catskills</span> Year-round resident</p>
+    </div>
+  </article>
+</div>
+<section class="notes">
+  <div>
+    <h2>The footage</h2>
+    <ul>
+      <li>Shot on a Sony A7S III in 4K UHD (3840 x 2160), 10-bit 4:2:2, S-Log3 / S-Gamut3.Cine.</li>
+      <li>Most clips are 120 fps and play here at 24 fps, five times slower than life. The deer is 60 fps, two and a half times slower.</li>
+      <li>Previews on this page are 1440p, compressed and watermarked. Licensed masters are the clean 4K camera originals, with graded versions alongside.</li>
+      <li>The selects run 8 to 10 seconds; the full takes are longer, so in and out points can move.</li>
+    </ul>
+    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+  </div>
+  <div>
+    <h2>Where it was filmed</h2>
+    <p>A wooded backyard and its tree line in Nashville, Tennessee, with feeders, a fence line and a playground in some frames and pure woodland in others. Every species here also occurs in the Catskills; the label on each clip says whether it lives there year-round or by season.</p>
+    <p>One honest note: the chickadees here are Carolina chickadees, the southern near twin of the black-capped chickadee that lives in the Catskills.</p>
+    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+  </div>
+  <div>
+    <h2>Next step</h2>
+    <p>Reply to Colton&rsquo;s email with the clip numbers that work for the series. He will pull the full takes and send the masters, graded and camera original.</p>
+    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+  <nav class="fnav" aria-label="Every page">
+    <a href="/">Home</a>
+    <a href="/workflow/">The Workflow</a>
+    <a href="/contact-sheets/">Contact Sheets</a>
+    <a href="/footage-levels/">Footage Levels</a>
+    <a href="/light-and-lens/">Light &amp; Lens</a>
+    <a href="/waveform/">Reading the Waveform</a>
+    <a href="/player/">Player (beta)</a>
+    <a href="/privacy/">App Privacy</a>
+    <a href="/licensing/plimsoll/" aria-current="page">Licensing: Plimsoll</a>
+  </nav>
+  <div class="fmeta">
+    <a href="https://vimeo.com/coltonphotography" target="_blank" rel="noopener">Vimeo</a>
+    <a href="https://coltonland.com/privacy/" target="_blank" rel="noopener">Site Privacy</a>
+    <a href="https://builtbycolton.com" target="_blank" rel="noopener">Built by Colton</a>
+  </div>
+  <p class="stamp">v1.0.0 &middot; Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.clip'));
+  function srcFor(card, log) { var v = card.querySelector('video'); return log ? v.dataset.log : v.dataset.graded; }
+  function setGrade(card, log) {
+    var v = card.querySelector('video'), box = card.querySelector('.ungraded');
+    box.checked = log;
+    var want = srcFor(card, log);
+    if (!v.getAttribute('src')) { v.dataset.want = want; return; }
+    if (v.getAttribute('src') === want) return;
+    var t = v.currentTime, playing = !v.paused;
+    v.setAttribute('src', want);
+    v.addEventListener('loadedmetadata', function once() { v.removeEventListener('loadedmetadata', once); try { v.currentTime = t; } catch (e) {} if (playing) v.play(); });
+  }
+  function ensureSrc(card) {
+    var v = card.querySelector('video');
+    if (!v.getAttribute('src')) v.setAttribute('src', v.dataset.want || srcFor(card, card.querySelector('.ungraded').checked));
+    return v;
+  }
+  cards.forEach(function (card) {
+    var v = card.querySelector('video');
+    card.querySelector('.play').addEventListener('click', function () {
+      ensureSrc(card);
+      if (v.paused) { v.play(); } else { v.pause(); }
+    });
+    v.addEventListener('play', function () { card.classList.add('playing'); });
+    v.addEventListener('pause', function () { card.classList.remove('playing'); });
+    card.querySelector('.ungraded').addEventListener('change', function (e) { setGrade(card, e.target.checked); });
+    card.querySelector('.full').addEventListener('click', function () {
+      ensureSrc(card); v.play();
+      if (v.requestFullscreen) v.requestFullscreen();
+      else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+    });
+  });
+  var g = document.getElementById('all-graded'), l = document.getElementById('all-log');
+  function all(log) {
+    g.setAttribute('aria-pressed', String(!log)); l.setAttribute('aria-pressed', String(log));
+    cards.forEach(function (c) { setGrade(c, log); });
+  }
+  g.addEventListener('click', function () { all(false); });
+  l.addEventListener('click', function () { all(true); });
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip')), count = document.getElementById('count');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var k = chip.dataset.g, n = 0;
+      chips.forEach(function (c) { var on = c === chip; c.classList.toggle('on', on); c.setAttribute('aria-pressed', String(on)); });
+      cards.forEach(function (c) {
+        var show = k === 'all' || c.dataset.groups.split(' ').indexOf(k) > -1;
+        c.hidden = !show; if (!show) c.querySelector('video').pause(); else n++;
+      });
+      count.textContent = n + ' shown';
+    });
+  });
+})();
+</script>
+</body>
+</html>
