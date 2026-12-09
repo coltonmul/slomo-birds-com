@@ -91,7 +91,7 @@ section.notes ul { padding-left:18px; }
 </style>
 </head>
 <body>
-<div class="wrap"><p class="topstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p></div>
+<div class="wrap"><p class="topstamp">Updated Wed / 2026-12-09 / 3:20 PM CT</p></div>
 <header class="intro">
   <div class="wrap">
     <p class="annot">Footage licensing &middot; Prepared for Plimsoll Studios</p>
@@ -661,18 +661,18 @@ section.notes ul { padding-left:18px; }
       <li>Previews on this page are 1440p, compressed and watermarked. Licensed masters are the clean 4K camera originals, with graded versions alongside.</li>
       <li>The selects run 8 to 10 seconds; the full takes are longer, so in and out points can move.</li>
     </ul>
-    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:20 PM CT</p>
   </div>
   <div>
     <h2>Where it was filmed</h2>
     <p>A wooded backyard and its tree line in Nashville, Tennessee, with feeders, a fence line and a playground in some frames and pure woodland in others. Every species here also occurs in the Catskills; the label on each clip says whether it lives there year-round or by season.</p>
     <p>One honest note: the chickadees here are Carolina chickadees, the southern near twin of the black-capped chickadee that lives in the Catskills.</p>
-    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:20 PM CT</p>
   </div>
   <div>
     <h2>Next step</h2>
     <p>Reply to Colton&rsquo;s email with the clip numbers that work for the series. He will pull the full takes and send the masters, graded and camera original.</p>
-    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+    <p class="sectstamp">Updated Wed / 2026-12-09 / 3:20 PM CT</p>
   </div>
 </section>
 </main>
@@ -694,7 +694,7 @@ section.notes ul { padding-left:18px; }
     <a href="https://coltonland.com/privacy/" target="_blank" rel="noopener">Site Privacy</a>
     <a href="https://builtbycolton.com" target="_blank" rel="noopener">Built by Colton</a>
   </div>
-  <p class="stamp">v1.0.0 &middot; Updated Wed / 2026-12-09 / 3:17 PM CT</p>
+  <p class="stamp">v1.0.1 &middot; Updated Wed / 2026-12-09 / 3:20 PM CT</p>
   </div>
 </footer>
 <script>
@@ -708,12 +708,13 @@ section.notes ul { padding-left:18px; }
     if (!v.getAttribute('src')) { v.dataset.want = want; return; }
     if (v.getAttribute('src') === want) return;
     var t = v.currentTime, playing = !v.paused;
+    v.preload = 'auto';
     v.setAttribute('src', want);
     v.addEventListener('loadedmetadata', function once() { v.removeEventListener('loadedmetadata', once); try { v.currentTime = t; } catch (e) {} if (playing) v.play(); });
   }
   function ensureSrc(card) {
     var v = card.querySelector('video');
-    if (!v.getAttribute('src')) v.setAttribute('src', v.dataset.want || srcFor(card, card.querySelector('.ungraded').checked));
+    if (!v.getAttribute('src')) { v.preload = 'auto'; v.setAttribute('src', v.dataset.want || srcFor(card, card.querySelector('.ungraded').checked)); }
     return v;
   }
   cards.forEach(function (card) {
